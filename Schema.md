@@ -39,5 +39,6 @@
 | id | integer | not null, primary key|
 | title | string | not null |    
 | body | string | not null |  
+| location | string | not null | 
   
   
