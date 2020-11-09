@@ -1,0 +1,43 @@
+### Postgres Database Schema
+
+ # users 
+| Column name| Data type | Details |
+| --- | --- | --- |
+| id | integer | not null, primary key|
+| username | string | not null, indexed, unique  |          
+|email	|string	| not null, indexed, unique |
+|password_digest|	string|	not null|
+|session_token|	string|	not null, indexed, unique|
+|created_at|	datetime|	not null|
+|updated_at|	datetime|	not null|
+
+* add_index: username, unique: true
+* add_index: email, unique: true
+* add_index: session_token, unique: true
+
+
+
+ # reviews
+| Column name| Data type | Details |
+| --- | --- | --- |
+| id | integer | not null, primary key|
+| title | string | not null |    
+| body | string | not null |          
+| author_id|integer| not null, indexed, primary key |
+| treehouse_id|integer| not null, indexed, primary key |
+|created_at|	datetime|	not null|
+|updated_at|	datetime|	not null|
+
+* add_index: author_id, unique: true
+* add_index: treehouse_id, unique: true
+* treehouse_id references treehouses
+* author_id references users
+
+ # treehouses
+| Column name| Data type | Details |
+| --- | --- | --- |
+| id | integer | not null, primary key|
+| title | string | not null |    
+| body | string | not null |  
+  
+  
