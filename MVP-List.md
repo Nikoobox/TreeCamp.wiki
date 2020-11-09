@@ -1,0 +1,1 @@
+TreeCamp, a HipCamp clone, is marketplace application that offers users outdoor stays in unique tree houses around the world. Users can search available sites based on requested dates and location, book and leave reviews. 
