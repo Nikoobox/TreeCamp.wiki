@@ -1,40 +1,46 @@
+```
 {
     entities: {
     users: {
         1: {
             id: 1,
-            firstname: 'Nikolay',
-            lastname: 'Shatalov',
-            email: 'myemail@gmail.com',
+            firstname: "Nikolay",
+            lastname: "Shatalov",
+            email: "myemail@gmail.com",
             created_at: "...",
         },
         4: {
             id: 4,
-            firstname: 'Karena',
-            lastname: 'Huang',
-            email: 'kh@gmail.com',
+            firstname: "Karena",
+            lastname: "Huang",
+            email: "kh@gmail.com",
             created_at: "...",
         }
     },
     treehouses: {
         1: {
             id: 1,
-            title: 'La Cabane Perchée Treehouse',
-            body: "Reminiscent of something out of Disney's Swiss Family Robinson, this quaint little Airbnb treehouse is perfect for anyone looking for a quiet, unique place to stay while visiting France. This little hut overlooks a beautiful view of the countryside",
-            location: 'France',
+            title: "La Cabane Perchée Treehouse",
+            body: "Reminiscent of something out of Disney's Swiss Family Robinson, 
+            this quaint little Airbnb treehouse is perfect for anyone looking for a quiet, 
+            unique place to stay while visiting France. This little hut overlooks a beautiful 
+            view of the countryside",
+            location: "France",
         },
         2: {
             id: 2,
-            title: 'Treehouse Blue Mountains',
-            body: "This secluded treehouse is perched above 600 acres of private wilderness in Australia's Blue Mountains. Meant for adults, the treehouse features a queen-sized bed, fireplace, and floor-to-ceiling windows with stunning views of Bowen's Creek Gorge.",
-            location: 'Australia',
+            title: "Treehouse Blue Mountains",
+            body: "This secluded treehouse is perched above 600 acres of private wilderness in 
+            Australia's Blue Mountains. Meant for adults, the treehouse features a queen-sized 
+            bed, fireplace, and floor-to-ceiling windows with stunning views of Bowen's Creek Gorge.",
+            location: "Australia",
         }
     },
     reviews: {
         1: {
             id: 1,
-            title: 'Great place!',
-            body: "The most romantic place I've ever been",
+            title: "Great place!",
+            body: "The most romantic place I have ever been",
             author_id: 4,
             treehouse_id: 1,
             created_at: "...",
@@ -43,7 +49,7 @@
         },
          3: {
             id: 3,
-            title: 'Unique experience',
+            title: "Unique experience",
             body: "Strongly recommend",
             author_id: 1,
             treehouse_id: 2,
@@ -53,3 +59,4 @@
         }
     }
 }
+```
