@@ -57,6 +57,16 @@
             updated_at: "..."
 
         }
+    },
+    ui: {
+        loading: true/false
+        modal: true/false
+    },
+    session{
+        id:null
+    },
+    errors: {
+        session: {id: null}
     }
 }
 ```
