@@ -9,4 +9,9 @@
 
 * `/users/:userId`  
 </br>`UserForm`  
-* > `BookingIndexItem`
+
+* `/treehouses/:treehouseId`     
+</br>`TreehouseShow`  
+`1. BookingForm`  
+`2. ReviewsForm`  
+`3. Map`
