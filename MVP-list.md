@@ -6,26 +6,19 @@ TreeCamp, a HipCamp clone, is marketplace application that offers users outdoor 
 * Users can sign up, sign in and sign out
 * Users can login as a guest (demo login) to explore the website
 
-### 3.Bookings/database creation (11/20/2020) - 2 days
-* Multiple tree house sites creation based on different location (specify several)
-* Data addition. Description, features etc.
-* Images addition
-* Adequate styling
-
-### 4.Spots (11/23/2020) - 3 days
+### 3.Spots (11/21/2020) - 3 days
 * Shows specific area with available spots(tree houses)
 * Implement Google Maps on search
 * Each show page displays information about the site
 * Bug-free navigation
 * Adequate styling
 
-### 4.Bookings/database creation (11/24/2020) - 1 day
-* Multiple tree house sites creation based on different location (specify several)
-* Data addition. Description, features etc.
+### 4.Bookings (11/23/2020) - 2 days
+* Logged in users can create and edit reservation
 * Images addition
 * Adequate styling
 
-### 5.Spots search (11/25/2020) - 1 day
+### 5.Spots search (11/25/2020) - 1.5 day
 * Spots search based on requested location
 * Implement Google Maps on search
 * Bug-free navigation
