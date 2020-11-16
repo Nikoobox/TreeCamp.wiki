@@ -70,13 +70,34 @@
 
 
 
- # essentials
+ # amenities
 | column name| data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key|
 | spot_id | integer | not null, indexed, foreign key|
+| portable_water | boolean | not_null |.  
+| kitchen | boolean | not_null |
+| shower | boolean | not_null |
+| wifi | boolean | not_null |
+| electricity | boolean | not_null |
+| bugs_spray | boolean | not_null |
+| zip_line | boolean | not_null |
+|created_at|	datetime|	not null|
+|updated_at|	datetime|	not null|
 
+* spot_id references spots
+* add_index: spot_id, unique: true
 
+ # details
+| column name| data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key|
+| spot_id | integer | not null, indexed, foreign key|
+|created_at|	datetime|	not null|
+|updated_at|	datetime|	not null|
+
+* spot_id references spots
+* add_index: spot_id, unique: true
 
  # reviews
 | column name| data type | details |
