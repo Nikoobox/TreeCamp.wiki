@@ -18,6 +18,22 @@
 
 
 
+ # spots
+| column name| data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key|
+| host_id | integer | not null, foreign key|
+| title | string | not null |    
+| description | string | not null |  
+| location | string | not null | 
+| country | string | not null | 
+| price | integer | not null | 
+|created_at|	datetime|	not null|
+|updated_at|	datetime|	not null|
+
+
+
+
  # reviews
 | column name| data type | details |
 | --- | --- | --- |
@@ -33,18 +49,5 @@
 * add_index: treehouse_id, unique: true
 * spot_id references treehouses
 * author_id references users
-
- # spots
-| column name| data type | details |
-| --- | --- | --- |
-| id | integer | not null, primary key|
-| host_id | integer | not null, foreign key|
-| title | string | not null |    
-| description | string | not null |  
-| location | string | not null | 
-| country | string | not null | 
-| price | integer | not null | 
-|created_at|	datetime|	not null|
-|updated_at|	datetime|	not null|
   
   
