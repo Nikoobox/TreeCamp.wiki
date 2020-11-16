@@ -122,6 +122,25 @@
 * spot_id references spots
 * add_index: spot_id, unique: true
 
+# bookings
+| column name| data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key|
+| spot_id | integer | not null, indexed, foreign key|
+| visitor_id | integer | not null, indexed, foreign key|
+| num_visitors| integer | not null |
+| checkin_date| date | not null |
+| checkout_date| date | not null |
+| total_cost| integer | not null |
+|created_at|	datetime|	not null|
+|updated_at|	datetime|	not null|
+
+* spot_id references spots
+* add_index: spot_id, unique: true
+* visitor_id references users
+* add_index: visitor_id, unique: true
+
+
  # reviews
 | column name| data type | details |
 | --- | --- | --- |
