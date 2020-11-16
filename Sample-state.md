@@ -67,7 +67,7 @@
                 created_at: "...",
                 updated_at: "..."
             },
-            details: {
+            detail: {
                 id: 1,
                 spot_id: 1,
                 min_nights: 3,
@@ -79,7 +79,7 @@
                 created_at: "...",
                 updated_at: "..."
             },
-            activities: {
+            activity: {
                 id: 1,
                 spot_id: 1,
                 min_nights: 3,
