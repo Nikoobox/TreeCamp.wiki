@@ -24,10 +24,13 @@
 | id | integer | not null, primary key|
 | host_id | integer | not null, foreign key|
 | title | string | not null |    
-| description | string | not null |  
+| description | string | not null |
+| price | integer | not null |   
 | location | string | not null | 
 | country | string | not null | 
-| price | integer | not null | 
+| latitude | float | not null | 
+| longitude | float | not null |
+
 |created_at|	datetime|	not null|
 |updated_at|	datetime|	not null|
 
