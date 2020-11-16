@@ -1,7 +1,7 @@
 ### Postgres Database Schema
 
  # users 
-| Column name| Data type | Details |
+| column name| data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key|
 | firstname | string |not null|  
@@ -19,7 +19,7 @@
 
 
  # reviews
-| Column name| Data type | Details |
+| column name| data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key|
 | title | string | not null |    
@@ -35,7 +35,7 @@
 * author_id references users
 
  # spots
-| Column name| Data type | Details |
+| column name| data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key|
 | host_id | integer | not null, foreign key|
