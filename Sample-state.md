@@ -94,13 +94,26 @@
             }
        
     },
+     bookings: {
+        1: {
+            id: 1,
+            visitor_id: 4,
+            spot_id: 1,
+            num_visitors: 4,
+            checkin_date: '2020-09-22',
+            checkout_date: '2020-09-25',
+            total_cost: 450,
+            created_at: "...",
+            updated_at: "..."
+
+        },
     reviews: {
         1: {
             id: 1,
             title: "Great place!",
             body: "The most romantic place I have ever been",
             author_id: 4,
-            treehouse_id: 1,
+            spot_id: 1,
             created_at: "...",
             updated_at: "..."
 
@@ -110,7 +123,7 @@
             title: "Unique experience",
             body: "Strongly recommend",
             author_id: 1,
-            treehouse_id: 2,
+            spot_id: 2,
             created_at: "...",
             updated_at: "..."
 
@@ -121,10 +134,10 @@
         modal: true/false
     },
     session{
-        id:null
+        session: {currentUserId: 2}
     },
     errors: {
-        session: {id: null}
+        login:["incorrect username/password combination"]
     }
 }
 ```
