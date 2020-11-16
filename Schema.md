@@ -31,8 +31,10 @@
 | latitude | float | not null | 
 | longitude | float | not null |
 |created_at|	datetime|	not null|
-|updated_at|	datetime|	not null|.  
+|updated_at|	datetime|	not null|     
 
+* add_index: host_id, unique: true
+* host_id references users
 
 
  # areas
@@ -45,6 +47,21 @@
 | lodging_provided | boolean | not_null |
 | lodging | string | not_null |
 | parking | boolean | not_null |
+| ada_access | boolean | not_null |
+|created_at|	datetime|	not null|
+|updated_at|	datetime|	not null|.  
+* spot_id references spots
+* author_id references users
+
+ # essentials
+| column name| data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key|
+| spot_id | integer | not null, indexed, foreign key|
+| elevator | boolean | not_null |
+| campfire | boolean | not_null |
+| toilet | boolean | not_null |
+| pets | boolean | not_null |
 |created_at|	datetime|	not null|
 |updated_at|	datetime|	not null|
 
@@ -61,7 +78,6 @@
 
 * add_index: author_id, unique: true
 * add_index: spot_id, unique: true
-* spot_id references spots
-* author_id references users
+
   
   
