@@ -17,15 +17,21 @@
             created_at: "...",
         }
     },
-    treehouses: {
+    spots: {
         1: {
             id: 1,
+            host_id: 4,
             title: "La Cabane Perchée Treehouse",
-            body: "Reminiscent of something out of Disney's Swiss Family Robinson, 
+            description: "Reminiscent of something out of Disney's Swiss Family Robinson, 
             this quaint little Airbnb treehouse is perfect for anyone looking for a quiet, 
             unique place to stay while visiting France. This little hut overlooks a beautiful 
             view of the countryside",
-            location: "France",
+            price: 150,
+            country: "France"
+            location: "Paris",
+            latitude: 12.456831,
+            longitude: 12.456831,
+            created_at: "...",
         },
         2: {
             id: 2,
