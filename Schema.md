@@ -63,7 +63,20 @@
 | toilet | boolean | not_null |
 | pets | boolean | not_null |
 |created_at|	datetime|	not null|
-|updated_at|	datetime|	not null|
+|updated_at|	datetime|	not null|.  
+
+* spot_id references spots
+* add_index: spot_id, unique: true
+
+
+
+ # essentials
+| column name| data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key|
+| spot_id | integer | not null, indexed, foreign key|
+
+
 
  # reviews
 | column name| data type | details |
