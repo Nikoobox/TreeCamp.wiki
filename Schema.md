@@ -38,8 +38,13 @@
 | Column name| Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key|
+| host_id | integer | not null, foreign key|
 | title | string | not null |    
-| body | string | not null |  
+| description | string | not null |  
 | location | string | not null | 
+| country | string | not null | 
+| price | integer | not null | 
+|created_at|	datetime|	not null|
+|updated_at|	datetime|	not null|
   
   
