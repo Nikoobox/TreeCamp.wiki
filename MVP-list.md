@@ -8,14 +8,12 @@ TreeCamp, a HipCamp clone, is marketplace application that offers users outdoor 
 
 ### 3.Spots (11/21/2020) - 3 days
 * Shows specific area with available spots(tree houses)
-* Implement Google Maps on search
 * Each show page displays information about the site
 * Bug-free navigation
 * Adequate styling
 
 ### 4.Bookings (11/23/2020) - 2 days
 * Logged in users can create and edit reservation
-* Images addition
 * Adequate styling
 
 ### 5.Spots search (11/25/2020) - 1.5 day
@@ -25,8 +23,8 @@ TreeCamp, a HipCamp clone, is marketplace application that offers users outdoor 
 * Adequate styling
 
 ### 6.Review sites (11/27/2020) - 1.5 days
-* Users can review their experience at specific site
-* Adequate styling
+* Users can review the specific site
+* Users can edit or delete their review
 
 ### 7.Production README (11/27/2020) - 0.5 day
 * Create documentation with proper description of completed work
