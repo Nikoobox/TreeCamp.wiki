@@ -36,6 +36,18 @@
 
 
 
+ # areas
+| column name| data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key|
+| spot_id | integer | not null, indexed, foreign key|
+| num_sites | integer | not_null |
+| max_guests | integer | not_null |
+| lodging_provided | boolean | not_null |
+| lodging | string | not_null |
+| parking | boolean | not_null |
+|created_at|	datetime|	not null|
+|updated_at|	datetime|	not null|
 
  # reviews
 | column name| data type | details |
@@ -49,8 +61,8 @@
 |updated_at|	datetime|	not null|
 
 * add_index: author_id, unique: true
-* add_index: treehouse_id, unique: true
-* spot_id references treehouses
+* add_index: spot_id, unique: true
+* spot_id references spots
 * author_id references users
   
   
