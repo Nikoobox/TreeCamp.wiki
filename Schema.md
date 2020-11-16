@@ -24,17 +24,17 @@
 | id | integer | not null, primary key|
 | title | string | not null |    
 | body | string | not null |          
-| author_id|integer| not null, indexed, primary key |
-| treehouse_id|integer| not null, indexed, primary key |
+| author_id|integer| not null, indexed, foreign key |
+| spot_id|integer| not null, indexed, foreign key |
 |created_at|	datetime|	not null|
 |updated_at|	datetime|	not null|
 
 * add_index: author_id, unique: true
 * add_index: treehouse_id, unique: true
-* treehouse_id references treehouses
+* spot_id references treehouses
 * author_id references users
 
- # treehouses
+ # spots
 | Column name| Data type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key|
