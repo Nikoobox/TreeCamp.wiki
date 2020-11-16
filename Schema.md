@@ -93,6 +93,29 @@
 | --- | --- | --- |
 | id | integer | not null, primary key|
 | spot_id | integer | not null, indexed, foreign key|
+| min_nights | integer | not null |
+| check_in | string | not null |
+| check_out | string | not null |
+| cancelation_policy | string | not null |
+| on_arrival | string | not null |
+| response_time | string | not null |
+|created_at|	datetime|	not null|
+|updated_at|	datetime|	not null|
+
+* spot_id references spots
+* add_index: spot_id, unique: true
+
+ # activities
+| column name| data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key|
+| spot_id | integer | not null, indexed, foreign key|
+| biking | boolean | not null |
+| fishing | boolean | not null |
+| stargazing | boolean | not null |
+| zip_lining | boolean | not null |
+| hiking | boolean | not null |
+| wildlife_watching | boolean | not null |
 |created_at|	datetime|	not null|
 |updated_at|	datetime|	not null|
 
