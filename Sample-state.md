@@ -29,18 +29,70 @@
             price: 150,
             country: "France"
             location: "Paris",
+            rating: 99,
             latitude: 12.456831,
             longitude: 12.456831,
             created_at: "...",
-        },
-        2: {
-            id: 2,
-            title: "Treehouse Blue Mountains",
-            body: "This secluded treehouse is perched above 600 acres of private wilderness in 
-            Australia's Blue Mountains. Meant for adults, the treehouse features a queen-sized 
-            bed, fireplace, and floor-to-ceiling windows with stunning views of Bowen's Creek Gorge.",
-            location: "Australia",
-        }
+            area: {
+                id: 1,
+                spot_id: 1,
+                num_sites: 1,
+                max_guests: 4,
+                parking: true,
+                ada_access: true,
+                created_at: "...",
+                updated_at: "..."
+            },
+            essential: {
+                id: 1,
+                spot_id: 1,
+                elevator: false,
+                campfire: true,
+                parking: true,
+                toilet: true,
+                pets: true,
+                created_at: "...",
+                updated_at: "..."
+            },
+            amenity: {
+                id: 1,
+                spot_id: 1,
+                portable_water: true,
+                kitchen: true,
+                shower: true,
+                wifi: true,
+                electricity: true,
+                bugs_spray: true,
+                zip_line: true,
+                created_at: "...",
+                updated_at: "..."
+            },
+            details: {
+                id: 1,
+                spot_id: 1,
+                min_nights: 3,
+                check_in: 'after 12pm',
+                check_out: 'after 10am',
+                cancelation_policy: 'strict',
+                on_arrival: 'meet and greet',
+                response_time: '20 minutes',
+                created_at: "...",
+                updated_at: "..."
+            },
+            activities: {
+                id: 1,
+                spot_id: 1,
+                min_nights: 3,
+                biking: true,
+                fishing: false,
+                stargazing: true,
+                zip_lining: true,
+                hiking: false,
+                wildlife_watching: false,
+                created_at: "...",
+                updated_at: "..."
+            }
+       
     },
     reviews: {
         1: {
