@@ -28,6 +28,7 @@
 | price | integer | not null |   
 | location | string | not null | 
 | country | string | not null | 
+| rating | integer | not null | 
 | latitude | float | not null | 
 | longitude | float | not null |
 |created_at|	datetime|	not null|
