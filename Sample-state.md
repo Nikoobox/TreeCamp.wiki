@@ -7,6 +7,7 @@
             firstname: "Nikolay",
             lastname: "Shatalov",
             email: "myemail@gmail.com",
+            all_bookings: [1,2,3,4],
             created_at: "...",
         },
         4: {
@@ -14,6 +15,7 @@
             firstname: "Karena",
             lastname: "Huang",
             email: "kh@gmail.com",
+            all_bookings: [1,2,3,4],
             created_at: "...",
         }
     },
