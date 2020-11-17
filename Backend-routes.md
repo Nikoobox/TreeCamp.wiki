@@ -11,9 +11,14 @@
 * `POST /api/session` -allows user to sign in  
 * `DELETE /api/session` -allows user to sign out    
 
-**treehouses**  
-* `GET /api/treehouses` -returns all treehouses in database  
-* `GET /api/treehouses/:treehouseId` -returns specific treehouse profile 
+**spots**  
+* `GET /api/spots` -returns all spots from database  
+* `GET /api/spots/:spotId` -returns specific spot profile 
+
+**bookings**  
+* `GET /api/users/:userId/bookings` -returns current user reservation 
+* `POST /api/bookings` -makes new reservation
+* `DELETE /api/bookings/:bookingId` -cancels user's reservation
   
 **reviews**  
 * `GET /api/treehouses/:treehouseId/reviews` -returns specific treehouse all reviews 
