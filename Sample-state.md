@@ -94,7 +94,7 @@
                 updatedAt: "..."
             },
             reviewIds: [1,2,3...],
-       
+            imageUrl: ['url1','url2']
     },
      bookings: {
         1: {
