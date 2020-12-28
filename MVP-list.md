@@ -13,7 +13,7 @@ TreeCamp, a HipCamp clone, is marketplace application that offers users outdoor 
 * Adequate styling
 
 ### 4.Bookings (11/23/2020) - 2 days
-* Logged in users can create and edit reservation
+* Logged in users can create, delete and edit reservation
 * Adequate styling
 
 ### 5.Spots search (11/25/2020) - 1.5 day
